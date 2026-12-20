@@ -1,0 +1,3 @@
+Not deployed publicly (local development only).
+Backend API: http://localhost:3000 (Node.js + Express, run via `npm start` inside backend/)
+Frontend: opened locally via VS Code Live Server (frontend/index.html)
